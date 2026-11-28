@@ -1,43 +1,23 @@
-# K21-Academy-Labs/Projects
-Labs and projects displaying (Featured Work, Tech Stack &amp; Cloud Ecosystem and GitHub Stats).
+# K21-Academy-Labs-Projects
+
+Cloud architecture labs and generative AI engineering projects showcasing end-to-end Retrieval-Augmented Generation (RAG) pipelines, serverless agentic workflows, and automated data processing on AWS.
+
+---
 
 # Hi there, I'm Anthony Jennings 👋
-
 ### Cloud Architect | Generative AI Engineer | Python Developer
 
 I design and deploy scalable cloud architectures and intelligent Retrieval-Augmented Generation (RAG) pipelines on AWS. My work centers on bridging robust infrastructure, automated data processing, and foundation models to solve real-world technical challenges.
 
-### 🚀 Featured Work
+---
 
-* **End-to-End AWS RAG System & Gradio UI**
-  * Built a full-stack conversational Q&A pipeline powered by **Amazon Bedrock** (Nova Micro & Titan Embeddings), **FAISS** vector search, and **LangChain**.
-  * Engineered multi-source context augmentation integrating local knowledge bases with live Wikipedia, YouTube, and web search tools inside an interactive **Gradio** web interface.
-* **Serverless GenAI Agent Architecture**
-  * Architected event-driven AI workflows combining **Amazon Bedrock Agents**, **OpenSearch Service** vector datastores, **AWS Lambda**, and Model Context Protocol (MCP) integrations.
-* **Statistical Data & Automation Pipelines**
-  * Developed automated Python scripts utilizing `pandas` and `numpy` to ingest, parse, and run statistical frequency analysis on historical datasets.
+## 🏗️ Featured Project: End-to-End AWS RAG System with External Tools
 
- ### 🛠️ Tech Stack & Cloud Ecosystem
+An end-to-end Retrieval-Augmented Generation (RAG) Q&A system built from scratch using **Amazon SageMaker Studio (JupyterLab)** and **Amazon Bedrock**. The pipeline combines local vector similarity search (**FAISS**) with keyword-routed external tool integrations (**YouTube**, **Wikipedia**, and **Web Search**) inside an interactive **Gradio** web interface.
 
-| Domain | Technologies & Services |
-| :--- | :--- |
-| **Cloud & Infrastructure** | AWS (Bedrock, SageMaker AI, IAM, S3, EC2, Lambda, OpenSearch, VPC) |
-| **AI / ML & RAG** | Amazon Nova, Titan Embeddings, LangChain, FAISS, Gradio, MCP |
-| **Languages & Data** | Python, JSON, SQL, Pandas, NumPy |
-| **DevOps & Security** | Least-Privilege IAM Policies, JupyterLab, Git, Linux/Windows System Administration |
+### System Architecture
 
-### 📊 GitHub Stats
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-### 📫 Connect With Me
-
-* **LinkedIn:** www.linkedin.com/in/anthony-jennings-306a65157
-* **Email:** ajennings5@me.com
-
-
-
+```mermaid
 flowchart TD
     %% Styling
     classDef user fill:#f9f,stroke:#333,stroke-width:2px;
@@ -95,5 +75,47 @@ flowchart TD
 
     %% Generation Flow
     PromptAug --> BedrockLLM
+    BedrockLLM -->|Grounded Answer + Sources| Gradio
+    BedrockLLM -.->|Logs Performance| Metrics
+```
+
+### Key Features & Capabilities
+* **Document Ingestion & Chunking:** Parses raw knowledge-base documents (`aws_rag.txt`) via **LangChain** into overlapping 500-character chunks.
+* **Vector Embeddings & Indexing:** Generates 1536-dimensional dense vector representations using **Amazon Bedrock (Titan Embeddings)** and persists them in a local **FAISS** index alongside source metadata.
+* **Dynamic Multi-Source Routing:** Combines top-*k* internal semantic search (configurable 1–5 sources) with conditional external tool routing triggered by user intent keywords (`video`/`tutorial`, `what is`/`define`, `latest`/`news`).
+* **Performance & Observability:** Tracks end-to-end latency (~0.75s average per query: ~0.20s retrieval, ~0.54s generation) and exports batch Q&A runs to `.json` and `.txt` logs.
+* **Interactive Gradio Web UI:** Provides real-time querying, source attribution (internal + external), and public tunnel sharing.
+
+---
+
+## 🚀 Other Featured Work
+* **Serverless GenAI Agent Architecture**
+  * Architected event-driven AI workflows combining **Amazon Bedrock Agents**, **OpenSearch Service** vector datastores, **AWS Lambda**, and Model Context Protocol (MCP) integrations.
+* **Statistical Data & Automation Pipelines**
+  * Developed automated Python scripts utilizing `pandas` and `numpy` to ingest, parse, and run statistical frequency analysis on historical datasets.
+
+---
+
+## 🛠️ Tech Stack & Cloud Ecosystem
+
+| Domain | Technologies & Services |
+| :--- | :--- |
+| **Cloud & Infrastructure** | AWS (Bedrock, SageMaker AI, IAM, S3, EC2, Lambda, OpenSearch, VPC) |
+| **AI / ML & RAG** | Amazon Nova, Titan Embeddings, LangChain, FAISS, Gradio, MCP |
+| **Languages & Data** | Python, JSON, SQL, Pandas, NumPy |
+| **DevOps & Security** | Least-Privilege IAM Policies, JupyterLab, Git, Linux/Windows System Administration |
+
+---
+
+## 📊 GitHub Stats
+
+![Anthony's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajennings5&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajennings5&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Connect With Me
+* **LinkedIn:** [linkedin.com/in/anthony-jennings-306a65157](https://www.linkedin.com/in/anthony-jennings-306a65157)
+* **Email:** ajennings5@me.com
     BedrockLLM -->|Grounded Answer + Sources| Gradio
     BedrockLLM -.->|Logs Performance| Metrics
