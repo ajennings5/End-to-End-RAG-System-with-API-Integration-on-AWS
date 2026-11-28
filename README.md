@@ -1,4 +1,4 @@
-# K21-Academy-Labs-Projects
+# End-to-End RAG System with API Integration on AWS
 
 Cloud architecture labs and generative AI engineering projects showcasing end-to-end Retrieval-Augmented Generation (RAG) pipelines, serverless agentic workflows, and automated data processing on AWS.
 
