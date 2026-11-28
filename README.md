@@ -1,4 +1,4 @@
-# K21-Academy-Labs/Projects
+# End-to-End RAG System with API Integration on AWS
 Labs and projects displaying (Featured Work, Tech Stack &amp; Cloud Ecosystem and GitHub Stats).
 
 # Hi there, I'm Anthony Jennings 👋
