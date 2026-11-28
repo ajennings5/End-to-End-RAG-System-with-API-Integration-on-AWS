@@ -17,7 +17,9 @@ I design and deploy scalable cloud architectures and intelligent Retrieval-Augme
 * **Statistical Data & Automation Pipelines**
   * Developed automated Python scripts utilizing `pandas` and `numpy` to ingest, parse, and run statistical frequency analysis on historical datasets.
 
- ### 🛠️ Tech Stack & Cloud Ecosystem
+---
+
+### 🛠️ Tech Stack & Cloud Ecosystem
 
 | Domain | Technologies & Services |
 | :--- | :--- |
@@ -26,6 +28,14 @@ I design and deploy scalable cloud architectures and intelligent Retrieval-Augme
 | **Languages & Data** | Python, JSON, SQL, Pandas, NumPy |
 | **DevOps & Security** | Least-Privilege IAM Policies, JupyterLab, Git, Linux/Windows System Administration |
 
+---
+
+### 📊 GitHub Stats
+
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+
+---
 ### 📊 GitHub Stats
 
 ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
