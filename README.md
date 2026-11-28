@@ -117,5 +117,5 @@ flowchart TD
 ## 📫 Connect With Me
 * **LinkedIn:** [linkedin.com/in/anthony-jennings-306a65157](https://www.linkedin.com/in/anthony-jennings-306a65157)
 * **Email:** ajennings5@me.com
-    BedrockLLM -->|Grounded Answer + Sources| Gradio
-    BedrockLLM -.->|Logs Performance| Metrics
+    *BedrockLLM -->|Grounded Answer + Sources| Gradio
+    *BedrockLLM -.->|Logs Performance| Metrics
